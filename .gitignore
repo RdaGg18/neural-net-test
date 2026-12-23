@@ -1,0 +1,7 @@
+web_playground/
+models/*
+env/
+datasets/
+__pycache__/
+*.py[cod]
+!models/note.md
